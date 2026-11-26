@@ -60,6 +60,12 @@ int main() {
 
     v3 = -v1;
     cout << "Negacion de v1: " << v3 << endl;
+    
+    cout << endl;
+    
+    cout << "Suma: " << v1 + v2 << endl;
+	cout << "Resta: " << v1 - v2 << endl;
+	cout << "Negacion: " << -v1 << endl;
 
     return 0;
 }
